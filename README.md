@@ -1,16 +1,328 @@
-## Hi there 👋
 
 <!--
-**ARUNKUMARMANIMARAN/ARUNKUMARMANIMARAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  HYDRA // ARUN KUMAR A/L MANIMARAN
 
-Here are some ideas to get you started:
+  CRIMSON       : Offensive Security
+  ELECTRIC BLUE : Infrastructure & Defense
+  EMERALD       : Development & Innovation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  BUILD • SECURE • INNOVATE
 -->
+
+<div align="center">
+
+  <!-- HYDRA HEADER -->
+
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:DC2626,50:2563EB,100:16A34A&text=ARUN%20KUMAR%20A%2FL%20MANIMARAN&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=HYDRA%20%7C%20BUILD%20%E2%80%A2%20SECURE%20%E2%80%A2%20INNOVATE&descAlignY=58&descSize=15&animation=fadeIn"
+    width="100%"
+    alt="HYDRA - Arun Kumar A/L Manimaran"
+  />
+
+  <br/>
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cybersecurity+Enthusiast;Software+Developer;Server+Engineering+Enthusiast;Building+%7C+Securing+%7C+Innovating"
+    alt="Cybersecurity Enthusiast | Software Developer | Server Engineering Enthusiast"
+  />
+
+  <br/><br/>
+
+  <a href="https://arun-portfolio-ruddy-nine.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/arun-kumar-manimaran-a8a65624a">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://www.instagram.com/manimaranarunkumar/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+
+</div>
+
+---
+
+## 👨‍💻 ABOUT ME
+
+Hello! I'm **Arun Kumar A/L Manimaran**, a technology enthusiast from Malaysia with interests in cybersecurity, software development, server engineering and technological innovation.
+
+I enjoy exploring technologies, developing practical applications, solving technical challenges and continuously expanding my knowledge.
+
+My interests extend beyond writing code. I believe in building secure systems, strengthening infrastructure, sharing knowledge and creating opportunities for the technology community.
+
+- 🔐 Interested in cybersecurity, ethical hacking and web application security.
+- 💻 Developing software and web-based applications.
+- 🖥️ Exploring server engineering, networking and infrastructure monitoring.
+- ☁️ Learning cloud technologies and security practices.
+- 🏆 Participating in IT competitions, hackathons and CTF challenges.
+- 🐉 Building **Tech Nexus Malaysia**, an IT learning and competition community.
+
+**Current Experience:** Server Team Intern at Aidan Technologies.
+
+---
+
+## 🎯 CURRENT FOCUS
+
+<div align="center">
+
+| 🔴 SECURITY | 🔵 INFRASTRUCTURE | 🟢 DEVELOPMENT |
+|:---:|:---:|:---:|
+| Web Application Security | Server Engineering | Software Development |
+| Vulnerability Assessment | Linux Administration | Web Applications |
+| Security Testing | Infrastructure Monitoring | Database Management |
+| Digital Forensics | Networking | Practical Projects |
+
+</div>
+
+My current learning and development priorities include:
+
+- Strengthening practical cybersecurity and web security knowledge.
+- Developing server administration and infrastructure troubleshooting skills.
+- Exploring monitoring, Docker and cloud technologies.
+- Building useful software applications and improving development practices.
+- Supporting technology learning and competition opportunities through Tech Nexus Malaysia.
+
+---
+
+## 🐉 THE HYDRA FRAMEWORK
+
+**Three heads. Three technical pillars. One mission.**
+
+<div align="center">
+
+| 🔴 CRIMSON | 🔵 ELECTRIC BLUE | 🟢 EMERALD |
+|:---:|:---:|:---:|
+| **OFFENSIVE SECURITY** | **INFRASTRUCTURE & DEFENSE** | **DEVELOPMENT & INNOVATION** |
+| Ethical Hacking | Server Engineering | Software Development |
+| Web Application Security | Networking | Web Applications |
+| Vulnerability Assessment | Linux Administration | Database Management |
+| Penetration Testing Concepts | Infrastructure Monitoring | Programming |
+| Digital Forensics | Cloud Computing | Technical Innovation |
+
+</div>
+
+---
+
+## 🛠️ TECHNOLOGY STACK
+
+### 🔴 CRIMSON | CYBERSECURITY & NETWORKING
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kali&theme=dark" alt="Kali Linux"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Digital%20Forensics-7C3AED?style=for-the-badge" alt="Digital Forensics"/>
+</p>
+
+### 🔵 ELECTRIC BLUE | INFRASTRUCTURE & DEFENSE
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,docker,aws,mysql,git,github&theme=dark" alt="Linux, Docker, AWS, MySQL, Git and GitHub"/>
+</p>
+
+### 🟢 EMERALD | SOFTWARE DEVELOPMENT
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,cs,dotnet,flutter&theme=dark" alt="HTML, CSS, JavaScript, PHP, Python, Java, C Sharp, .NET and Flutter"/>
+</p>
+
+---
+
+## 🚀 FEATURED REPOSITORIES
+
+<div align="center">
+
+### 🔴 SECURITY | 🔵 INFRASTRUCTURE | 🟢 DEVELOPMENT
+
+<a href="https://github.com/ARUNKUMARMANIMARAN/arun-portfolio">
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=arun-portfolio&theme=tokyonight&hide_border=true"
+    alt="Arun Portfolio Repository"
+  />
+</a>
+
+<a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION">
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=CODENECTION&theme=tokyonight&hide_border=true&description_lines_count=3&v=2"
+    alt="CODENECTION Repository"
+  />
+</a>
+
+<a href="https://github.com/ARUNKUMARMANIMARAN/UTM-HACKATHON">
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=UTM-HACKATHON&theme=tokyonight&hide_border=true"
+    alt="UTM Hackathon Repository"
+  />
+</a>
+
+</div>
+
+### 🐉 PROJECT SPOTLIGHT: CODENECTION
+
+**Connecting Malaysia's Competitive Tech Community.**
+
+CODENECTION is an application designed to bring together technology enthusiasts across Malaysia who share an interest in competitive technology events.
+
+**Core areas:**
+
+- 🏆 Hackathons
+- 🔐 Capture The Flag (CTF)
+- 💡 Innovathons
+- 💻 Fast Coding Competitions
+
+The platform aims to help enthusiasts discover opportunities, connect with like-minded participants and build a stronger competitive technology community.
+
+**Discover. Connect. Collaborate. Compete.**
+
+### 🧪 OTHER PROJECT WORK
+
+| Project | Focus |
+|:---|:---|
+| **SafeSpace** | Web-based safety and support platform |
+| **TOURNEXUS UTHM** | Tournament management platform |
+| **Cattle Rearing System** | Web-based management system |
+| **PEKAN GO** | Tourism application |
+
+<sub>Some projects are academic, developmental or collaborative work and may not be publicly available.</sub>
+
+---
+
+## 🐲 TECH NEXUS MALAYSIA
+
+<div align="center">
+
+  <h3>Connecting Malaysia's IT Community</h3>
+
+  **LEARN • COLLABORATE • COMPETE • INNOVATE**
+
+</div>
+
+Tech Nexus Malaysia is a community initiative focused on connecting students and technology enthusiasts through learning, collaboration and competition.
+
+Our areas of interest include:
+
+- 🎯 Capture The Flag (CTF) competitions.
+- 💻 Hackathons and coding competitions.
+- 🤝 Team formation and collaboration.
+- 💼 Career and internship opportunities.
+- 📚 Learning resources and project showcases.
+
+Our mission is to encourage more students to explore technology, participate in competitions and grow together as a community.
+
+---
+
+## 🏆 ACHIEVEMENTS & RECOGNITION
+
+<div align="center">
+
+| Recognition | Achievement |
+|:---|:---:|
+| PPKOMP 2025 | 🥉 Bronze Award |
+| PPKOMP 2026 | 🥇 Gold Award |
+
+</div>
+
+These experiences reflect my continued interest in technology competitions, practical problem-solving and collaborative innovation.
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+  <!-- GITHUB STATS AND TOP LANGUAGES -->
+
+  <a href="https://github.com/ARUNKUMARMANIMARAN">
+    <img
+      width="49%"
+      src="https://github-readme-stats.vercel.app/api?username=ARUNKUMARMANIMARAN&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+      alt="GitHub Statistics"
+    />
+  </a>
+
+  <a href="https://github.com/ARUNKUMARMANIMARAN">
+    <img
+      width="49%"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARUNKUMARMANIMARAN&layout=compact&theme=tokyonight&hide_border=true"
+      alt="Most Used Programming Languages"
+    />
+  </a>
+
+  <br/><br/>
+
+  <!-- CONTRIBUTION STREAK -->
+
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com?user=ARUNKUMARMANIMARAN&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+
+  <br/><br/>
+
+  <!-- GITHUB PROFILE TROPHIES -->
+
+  <a href="https://github.com/ARUNKUMARMANIMARAN">
+    <img
+      width="100%"
+      src="https://gitshine.com/trophy?username=ARUNKUMARMANIMARAN&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
+      alt="GitHub Profile Trophies"
+    />
+  </a>
+
+---
+
+## 🤝 LET'S CONNECT
+
+I'm interested in connecting with developers, cybersecurity enthusiasts, technology students and professionals.
+
+Whether it's discussing cybersecurity, collaborating on projects, exploring new technologies or sharing opportunities, let's connect!
+
+<div align="center">
+
+  <a href="https://arun-portfolio-ruddy-nine.vercel.app/">
+    <img
+      src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"
+      alt="Explore Portfolio"
+    />
+  </a>
+
+  <a href="https://www.linkedin.com/in/arun-kumar-manimaran-a8a65624a">
+    <img
+      src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="Connect on LinkedIn"
+    />
+  </a>
+
+  <a href="https://www.instagram.com/manimaranarunkumar/">
+    <img
+      src="https://img.shields.io/badge/FOLLOW%20ON%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+      alt="Follow on Instagram"
+    />
+  </a>
+
+</div>
+
+---
+
+<div align="center">
+
+  <h3>🔴 BUILD. 🔵 SECURE. 🟢 INNOVATE.</h3>
+
+  **One vision. Three pillars. Endless possibilities.**
+
+  <br/>
+
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:2563EB,100:16A34A&height=120&section=footer"
+    width="100%"
+    alt="HYDRA Footer"
+  />
+
+</div>
