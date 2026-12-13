@@ -28,6 +28,15 @@
   alt="HYDRA - Arun Kumar A/L Manimaran"
 />
 
+
+<p align="center">
+  <img
+    src="./hydra-logo.png"
+    width="180"
+    alt="HYDRA Three-Headed Dragon Emblem"
+  />
+</p>
+
   <br/><br/>
 
   <a href="https://arun-portfolio-ruddy-nine.vercel.app/">
