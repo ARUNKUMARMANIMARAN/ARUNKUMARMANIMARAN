@@ -21,10 +21,12 @@
 
   <br/>
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cybersecurity+Enthusiast;Software+Developer;Server+Engineering+Enthusiast;Building+%7C+Securing+%7C+Innovating"
-    alt="Cybersecurity Enthusiast | Software Developer | Server Engineering Enthusiast"
-  />
+  
+<img
+  src="hydra-banner.png"
+  width="100%"
+  alt="HYDRA - Arun Kumar A/L Manimaran"
+/>
 
   <br/><br/>
 
