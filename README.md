@@ -32,7 +32,7 @@
 <p align="center">
   <img
     src="./hydra-logo.png"
-    width="180"
+    width="150"
     alt="HYDRA Three-Headed Dragon Emblem"
   />
 </p>
