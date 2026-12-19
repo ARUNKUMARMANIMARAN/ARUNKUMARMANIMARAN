@@ -101,6 +101,14 @@ My current learning and development priorities include:
 
 <div align="center">
 
+  <!-- THE THREE HYDRA PILLARS -->
+
+  <img src="./hydra-crimson.png" width="30%" alt="Crimson - Offensive Security"/>
+  <img src="./hydra-blue.png" width="30%" alt="Electric Blue - Infrastructure and Defense"/>
+  <img src="./hydra-emerald.png" width="30%" alt="Emerald - Development and Innovation"/>
+
+  <br/>
+
 | 🔴 CRIMSON | 🔵 ELECTRIC BLUE | 🟢 EMERALD |
 |:---:|:---:|:---:|
 | **OFFENSIVE SECURITY** | **INFRASTRUCTURE & DEFENSE** | **DEVELOPMENT & INNOVATION** |
