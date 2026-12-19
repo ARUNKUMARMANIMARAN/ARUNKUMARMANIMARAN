@@ -12,19 +12,11 @@
 
   <!-- HYDRA HEADER -->
 
-  <img
-    src="./hydra-banner.png"
-    width="100%"
-    alt="HYDRA - Arun Kumar A/L Manimaran"
-  />
+  <img src="./hydra-banner.png" width="100%" alt="HYDRA - Arun Kumar A/L Manimaran"/>
 
   <br/>
 
-  <img
-    src="./hydra-logo.png"
-    width="150"
-    alt="HYDRA Three-Headed Dragon Emblem"
-  />
+  <img src="./hydra-logo.png" width="150" alt="HYDRA Three-Headed Dragon Emblem"/>
 
   <br/><br/>
 
@@ -99,8 +91,6 @@ My current learning and development priorities include:
 **Three heads. Three technical pillars. One mission.**
 
 <div align="center">
-
-  <!-- THE THREE HYDRA PILLARS -->
 
   <img src="./hydra-crimson.png" width="30%" alt="Crimson - Offensive Security"/>
   <img src="./hydra-blue.png" width="30%" alt="Electric Blue - Infrastructure and Defense"/>
@@ -177,11 +167,19 @@ My current learning and development priorities include:
   />
 </a>
 
+<a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION">
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=CODENECTION&theme=tokyonight&hide_border=true"
+    alt="SafeSpace Project Repository"
+  />
+</a>
+
 </div>
 
 ---
 
-<!-- TOURNEXUS PROJECT SPOTLIGHT -->
+<!-- PROJECT 01: TOURNEXUS -->
 
 <div align="center">
 
@@ -210,7 +208,7 @@ It aims to provide a connected environment where participants can discover compe
 | 📊 Performance | Monitor competitive performance. |
 | 💰 Wealth & Budget | Dedicated areas for managing competition-related finances. |
 
-### 🖥️ PLATFORM INTERFACE
+### 🖥️ TOURNEXUS INTERFACE
 
 **01 — WAR ROOM**
 
@@ -272,17 +270,99 @@ TOURNEXUS aims to make competitive technology participation more accessible by b
 
 ---
 
+<!-- PROJECT 02: SAFESPACE -->
+
+<div align="center">
+
+# 🛡️ SAFESPACE
+
+### YOUR CAMPUS. YOUR SAFETY. ONE TAP AWAY.
+
+**A Campus Safety and Emergency Support Platform**
+
+</div>
+
+SafeSpace is a web-based campus safety platform designed to help students access emergency assistance, important contacts and campus safety information.
+
+The platform brings together emergency support features and campus safety resources in one accessible interface.
+
+### 🚀 PLATFORM FEATURES
+
+| Feature | Description |
+|:---|:---|
+| 🆘 One-Tap SOS | Emergency assistance interface for requesting help. |
+| 📍 Live Campus Map | Campus map and safe-zone information. |
+| 📞 Emergency Contacts | Quick access to campus security, health services and emergency hotlines. |
+| 🔕 Silent Mode | Interface option for discreet assistance. |
+| 🔔 Alerts & Announcements | Campus safety notifications and updates. |
+| 🛡️ Safety Resources | Access to campus safety information and resources. |
+| ⚙️ Profile & Settings | Personal profile and application settings. |
+
+### 🖥️ SAFESPACE INTERFACE
+
+**01 — CAMPUS DASHBOARD**
+
+The main dashboard brings together emergency SOS access, quick contacts, campus map information, alerts and safety indicators.
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-dashboard.png"
+    width="100%"
+    alt="SafeSpace Campus Dashboard"
+  />
+</p>
+
+**02 — EMERGENCY CONTACTS**
+
+An emergency contacts directory providing access to campus services and national emergency hotlines.
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-contacts.png"
+    width="100%"
+    alt="SafeSpace Emergency Contacts Directory"
+  />
+</p>
+
+**03 — ALERTS & ANNOUNCEMENTS**
+
+A dedicated interface for emergency alerts, safety advisories and informational campus announcements.
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-alerts.png"
+    width="100%"
+    alt="SafeSpace Alerts and Announcements"
+  />
+</p>
+
+### 🌟 PROJECT VISION
+
+SafeSpace aims to make campus safety information and emergency support more accessible through a centralised digital platform.
+
+**Stay informed. Stay connected. Stay safe.**
+
+<p align="center">
+  <a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION">
+    <img
+      src="https://img.shields.io/badge/EXPLORE%20SAFESPACE-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="Explore SafeSpace on GitHub"
+    />
+  </a>
+</p>
+
+---
+
 <!-- OTHER PROJECTS -->
 
 ### 🧪 OTHER PROJECT WORK
 
 | Project | Focus |
 |:---|:---|
-| **CODENECTION / SafeSpace** | One project — web-based application and platform |
 | **Cattle Rearing System** | Full-stack web application |
 | **PEKAN GO** | Tourism application |
 
-<sub>CODENECTION and SafeSpace refer to the same project and are listed together to avoid duplication. Some projects are academic, developmental or collaborative work and may not be publicly available.</sub>
+<sub>Some projects are academic, developmental or collaborative work and may not be publicly available.</sub>
 
 ---
 
@@ -337,8 +417,6 @@ These experiences reflect my continued interest in technology competitions, prac
 
 <div align="center">
 
-  <!-- GITHUB STATS AND TOP LANGUAGES -->
-
   <a href="https://github.com/ARUNKUMARMANIMARAN">
     <img
       width="49%"
@@ -357,8 +435,6 @@ These experiences reflect my continued interest in technology competitions, prac
 
   <br/><br/>
 
-  <!-- CONTRIBUTION STREAK -->
-
   <img
     width="70%"
     src="https://streak-stats.demolab.com?user=ARUNKUMARMANIMARAN&theme=tokyonight&hide_border=true"
@@ -366,8 +442,6 @@ These experiences reflect my continued interest in technology competitions, prac
   />
 
   <br/><br/>
-
-  <!-- GITHUB PROFILE TROPHIES -->
 
   <a href="https://github.com/ARUNKUMARMANIMARAN">
     <img
