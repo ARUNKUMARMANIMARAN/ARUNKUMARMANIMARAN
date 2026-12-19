@@ -1,46 +1,42 @@
- <!--
-  HYDRA // ARUN KUMAR A/L MANIMARAN
+  <!--
+HYDRA // ARUN KUMAR A/L MANIMARAN
 
-  CRIMSON       : Offensive Security
-  ELECTRIC BLUE : Infrastructure & Defense
-  EMERALD       : Development & Innovation
+CRIMSON       : Offensive Security
+ELECTRIC BLUE : Infrastructure & Defense
+EMERALD       : Development & Innovation
 
-  BUILD • SECURE • INNOVATE
+BUILD • SECURE • INNOVATE
 -->
 
 <div align="center">
 
-  <!-- HYDRA HEADER -->
+<img src="./hydra-banner.png" width="100%" alt="HYDRA - Arun Kumar A/L Manimaran"/>
 
-  <img src="./hydra-banner.png" width="100%" alt="HYDRA - Arun Kumar A/L Manimaran"/>
+<br/>
 
-  <br/>
+<img src="./hydra-logo.png" width="150" alt="HYDRA Three-Headed Dragon Emblem"/>
 
-  <img src="./hydra-logo.png" width="150" alt="HYDRA Three-Headed Dragon Emblem"/>
+<br/><br/>
 
-  <br/><br/>
-
-  <a href="https://arun-portfolio-ruddy-nine.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/arun-kumar-manimaran-a8a65624a">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://www.instagram.com/manimaranarunkumar/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+<a href="https://arun-portfolio-ruddy-nine.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/arun-kumar-manimaran-a8a65624a">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://www.instagram.com/manimaranarunkumar/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
-
 <p align="center">
   <img src="./divider-about.png" width="100%" alt="About Me"/>
 </p>
+
+## 👨‍💻 ABOUT ME
 
 Hello! I'm **Arun Kumar A/L Manimaran**, a technology enthusiast from Malaysia with interests in cybersecurity, software development, server engineering and technological innovation.
 
@@ -64,7 +60,7 @@ My interests extend beyond writing code. I believe in building secure systems, s
 <div align="center">
 
 | 🔴 SECURITY | 🔵 INFRASTRUCTURE | 🟢 DEVELOPMENT |
-|:---:|:---:|:---:|
+| :---: | :---: | :---: |
 | Web Application Security | Server Engineering | Software Development |
 | Vulnerability Assessment | Linux Administration | Web Applications |
 | Security Testing | Infrastructure Monitoring | Database Management |
@@ -82,24 +78,24 @@ My current learning and development priorities include:
 
 ---
 
-<!-- HYDRA FRAMEWORK -->
-
 <p align="center">
   <img src="./divider-framework.png" width="100%" alt="HYDRA Framework"/>
 </p>
+
+## 🐉 THE HYDRA FRAMEWORK
 
 **Three heads. Three technical pillars. One mission.**
 
 <div align="center">
 
-  <img src="./hydra-crimson.png" width="30%" alt="Crimson - Offensive Security"/>
-  <img src="./hydra-blue.png" width="30%" alt="Electric Blue - Infrastructure and Defense"/>
-  <img src="./hydra-emerald.png" width="30%" alt="Emerald - Development and Innovation"/>
+<img src="./hydra-crimson.png" width="30%" alt="Crimson - Offensive Security"/>
+<img src="./hydra-blue.png" width="30%" alt="Electric Blue - Infrastructure and Defense"/>
+<img src="./hydra-emerald.png" width="30%" alt="Emerald - Development and Innovation"/>
 
-  <br/>
+<br/>
 
 | 🔴 CRIMSON | 🔵 ELECTRIC BLUE | 🟢 EMERALD |
-|:---:|:---:|:---:|
+| :---: | :---: | :---: |
 | **OFFENSIVE SECURITY** | **INFRASTRUCTURE & DEFENSE** | **DEVELOPMENT & INNOVATION** |
 | Ethical Hacking | Server Engineering | Software Development |
 | Web Application Security | Networking | Web Applications |
@@ -111,11 +107,11 @@ My current learning and development priorities include:
 
 ---
 
-<!-- TECHNOLOGY STACK -->
-
 <p align="center">
   <img src="./divider-stack.png" width="100%" alt="Technology Stack"/>
 </p>
+
+## 🛠️ TECHNOLOGY STACK
 
 ### 🔴 CRIMSON | CYBERSECURITY & NETWORKING
 
@@ -141,49 +137,36 @@ My current learning and development priorities include:
 
 ---
 
-<!-- FEATURED REPOSITORIES -->
-
 <p align="center">
   <img src="./divider-repositories.png" width="100%" alt="Featured Repositories"/>
 </p>
+
+## 📂 FEATURED REPOSITORIES
 
 <div align="center">
 
 ### 🔴 SECURITY | 🔵 INFRASTRUCTURE | 🟢 DEVELOPMENT
 
 <a href="https://github.com/ARUNKUMARMANIMARAN/arun-portfolio">
-  <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=arun-portfolio&theme=tokyonight&hide_border=true"
-    alt="Arun Portfolio Repository"
-  />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=arun-portfolio&theme=tokyonight&hide_border=true" alt="Arun Portfolio Repository"/>
 </a>
-
-<a href="https://github.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/tree/main/Tournament_codex">
-  <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=UTM-HACKATHON&theme=tokyonight&hide_border=true"
-    alt="TOURNEXUS Project Repository"
-  />
+<a href="https://github.com/ARUNKUMARMANIMARAN/UTM-HACKATHON">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=UTM-HACKATHON&theme=tokyonight&hide_border=true" alt="UTM Hackathon Repository"/>
 </a>
-
 <a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION">
-  <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=CODENECTION&theme=tokyonight&hide_border=true"
-    alt="SafeSpace Project Repository"
-  />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=CODENECTION&theme=tokyonight&hide_border=true" alt="CODENECTION Repository"/>
+</a>
+<a href="https://github.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=cattle-rearing-management-system&theme=tokyonight&hide_border=true" alt="Cattle Rearing Management System Repository"/>
 </a>
 
 </div>
 
 ---
 
-<!-- PROJECT 01: TOURNEXUS -->
+## 🐉 PROJECT 01 — TOURNEXUS
 
 <div align="center">
-
-# 🐉 TOURNEXUS
 
 ### DISCOVER. CONNECT. COLLABORATE. COMPETE.
 
@@ -198,7 +181,7 @@ It aims to provide a connected environment where participants can discover compe
 ### 🚀 PLATFORM FEATURES
 
 | Feature | Description |
-|:---|:---|
+| :--- | :--- |
 | 🎯 Event Discovery | Explore technology competitions and discover opportunities. |
 | 🤝 Squad Search | Find teammates and connect with potential collaborators. |
 | 👥 Team Profiles | View team information and member profiles. |
@@ -215,11 +198,7 @@ It aims to provide a connected environment where participants can discover compe
 A dedicated team collaboration space featuring team communication, member presence, challenge progress and team status.
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-warroom.png"
-    width="100%"
-    alt="TOURNEXUS War Room Interface"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-warroom.png" width="100%" alt="TOURNEXUS War Room Interface"/>
 </p>
 
 **02 — GLOBAL RANKING**
@@ -227,11 +206,7 @@ A dedicated team collaboration space featuring team communication, member presen
 A competitive leaderboard displaying team and hacker rankings, wins and experience points (XP).
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-ranking.png"
-    width="100%"
-    alt="TOURNEXUS Global Ranking Interface"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-ranking.png" width="100%" alt="TOURNEXUS Global Ranking Interface"/>
 </p>
 
 **03 — EVENT DISCOVERY**
@@ -239,11 +214,7 @@ A competitive leaderboard displaying team and hacker rankings, wins and experien
 An event discovery interface featuring competition categories, event listings, prize information and competition opportunities.
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-events.png"
-    width="100%"
-    alt="TOURNEXUS Event Discovery Interface"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-events.png" width="100%" alt="TOURNEXUS Event Discovery Interface"/>
 </p>
 
 ### 🎮 COMPETITIVE TECHNOLOGY AREAS
@@ -261,20 +232,15 @@ TOURNEXUS aims to make competitive technology participation more accessible by b
 
 <p align="center">
   <a href="https://github.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/tree/main/Tournament_codex">
-    <img
-      src="https://img.shields.io/badge/EXPLORE%20TOURNEXUS-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Explore TOURNEXUS on GitHub"
-    />
+    <img src="https://img.shields.io/badge/EXPLORE%20TOURNEXUS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore TOURNEXUS on GitHub"/>
   </a>
 </p>
 
 ---
 
-<!-- PROJECT 02: SAFESPACE -->
+## 🛡️ PROJECT 02 — SAFESPACE
 
 <div align="center">
-
-# 🛡️ SAFESPACE
 
 ### YOUR CAMPUS. YOUR SAFETY. ONE TAP AWAY.
 
@@ -289,7 +255,7 @@ The platform brings together emergency support features and campus safety resour
 ### 🚀 PLATFORM FEATURES
 
 | Feature | Description |
-|:---|:---|
+| :--- | :--- |
 | 🆘 One-Tap SOS | Emergency assistance interface for requesting help. |
 | 📍 Live Campus Map | Campus map and safe-zone information. |
 | 📞 Emergency Contacts | Quick access to campus security, health services and emergency hotlines. |
@@ -305,11 +271,7 @@ The platform brings together emergency support features and campus safety resour
 The main dashboard brings together emergency SOS access, quick contacts, campus map information, alerts and safety indicators.
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-dashboard.png"
-    width="100%"
-    alt="SafeSpace Campus Dashboard"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-dashboard.png" width="100%" alt="SafeSpace Campus Dashboard"/>
 </p>
 
 **02 — EMERGENCY CONTACTS**
@@ -317,11 +279,7 @@ The main dashboard brings together emergency SOS access, quick contacts, campus 
 An emergency contacts directory providing access to campus services and national emergency hotlines.
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-contacts.png"
-    width="100%"
-    alt="SafeSpace Emergency Contacts Directory"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-contacts.png" width="100%" alt="SafeSpace Emergency Contacts Directory"/>
 </p>
 
 **03 — ALERTS & ANNOUNCEMENTS**
@@ -329,11 +287,7 @@ An emergency contacts directory providing access to campus services and national
 A dedicated interface for emergency alerts, safety advisories and informational campus announcements.
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-alerts.png"
-    width="100%"
-    alt="SafeSpace Alerts and Announcements"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/safespace-alerts.png" width="100%" alt="SafeSpace Alerts and Announcements"/>
 </p>
 
 ### 🌟 PROJECT VISION
@@ -344,20 +298,15 @@ SafeSpace aims to make campus safety information and emergency support more acce
 
 <p align="center">
   <a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION">
-    <img
-      src="https://img.shields.io/badge/EXPLORE%20SAFESPACE-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Explore SafeSpace on GitHub"
-    />
+    <img src="https://img.shields.io/badge/EXPLORE%20SAFESPACE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore SafeSpace on GitHub"/>
   </a>
 </p>
 
 ---
 
-<!-- PROJECT 03: CATTLE REARING MANAGEMENT SYSTEM -->
+## 🐄 PROJECT 03 — CATTLE REARING MANAGEMENT SYSTEM
 
 <div align="center">
-
-# 🐄 CATTLE REARING MANAGEMENT SYSTEM
 
 ### SMARTER MANAGEMENT. BETTER DECISIONS.
 
@@ -372,7 +321,7 @@ The system brings together cattle records, inventory management, food recommenda
 ### 🚀 SYSTEM FEATURES
 
 | Feature | Description |
-|:---|:---|
+| :--- | :--- |
 | 👤 User Management | User registration, login and profile management. |
 | 🐄 Cattle Management | Manage cattle records and listings. |
 | 🔎 Search | Search and access cattle information. |
@@ -388,7 +337,7 @@ The system brings together cattle records, inventory management, food recommenda
 **01 — CATTLE FOOD CALCULATOR**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/cattle-food-calculator.png" width="32%" />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/cattle-food-calculator.png" width="100%" alt="Cattle Rearing System - Food Calculator"/>
 </p>
 
 **02 — PAYMENT SECURITY VERIFICATION**
@@ -396,13 +345,13 @@ The system brings together cattle records, inventory management, food recommenda
 The payment interface incorporates the Time-Locked Mouse Management (TLMM) approach as part of its verification process.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/payment-security-verification.png" width="32%" />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/payment-security-verification.png" width="100%" alt="Cattle Rearing System - Payment Security Verification"/>
 </p>
 
 **03 — CATTLE INVENTORY MANAGEMENT**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/cattle-inventory-management.png" width="32%" />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/cattle-inventory-management.png" width="100%" alt="Cattle Rearing System - Inventory Management"/>
 </p>
 
 ### 🌟 PROJECT OBJECTIVE
@@ -411,39 +360,34 @@ The system aims to simplify cattle farm operations by providing a centralised pl
 
 <p align="center">
   <a href="https://github.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system">
-    <img
-      src="https://img.shields.io/badge/EXPLORE%20CATTLE%20SYSTEM-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Explore Cattle Rearing Management System"
-    />
+    <img src="https://img.shields.io/badge/EXPLORE%20CATTLE%20SYSTEM-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Cattle Rearing Management System"/>
   </a>
 </p>
 
 ---
 
-<!-- OTHER PROJECTS -->
-
-### 🧪 OTHER PROJECT WORK
+## 🧪 OTHER PROJECT WORK
 
 | Project | Focus |
-|:---|:---|
-| **PEKAN GO** | Tourism application |
-| **Vulnscan / CVE Watch** | Vulnerability monitoring and CVE tracking development |
+| :--- | :--- |
+| **PEKAN GO** | Tourism application — collaborative project. |
+| **Vulnscan / CVE Watch** | Vulnerability monitoring and CVE tracking development. |
 
 <sub>Some projects are academic, developmental or collaborative work and may not be publicly available.</sub>
 
 ---
 
-<!-- TECH NEXUS MALAYSIA -->
-
 <p align="center">
   <img src="./divider-community.png" width="100%" alt="Tech Nexus Malaysia"/>
 </p>
 
+## 🌐 TECH NEXUS MALAYSIA
+
 <div align="center">
 
-  <h3>Connecting Malaysia's IT Community</h3>
+### Connecting Malaysia's IT Community
 
-  **LEARN • COLLABORATE • COMPETE • INNOVATE**
+**LEARN • COLLABORATE • COMPETE • INNOVATE**
 
 </div>
 
@@ -466,7 +410,7 @@ Our mission is to encourage more students to explore technology, participate in 
 <div align="center">
 
 | Recognition | Achievement |
-|:---|:---:|
+| :--- | :---: |
 | PPKOMP 2025 | 🥉 Bronze Award |
 | PPKOMP 2026 | 🥇 Gold Award |
 
@@ -476,47 +420,30 @@ These experiences reflect my continued interest in technology competitions, prac
 
 ---
 
-<!-- GITHUB STATISTICS -->
-
 <p align="center">
   <img src="./divider-stats.png" width="100%" alt="GitHub Statistics"/>
 </p>
 
+## 📊 GITHUB STATISTICS
+
 <div align="center">
 
-  <a href="https://github.com/ARUNKUMARMANIMARAN">
-    <img
-      width="49%"
-      src="https://github-readme-stats.vercel.app/api?username=ARUNKUMARMANIMARAN&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-      alt="GitHub Statistics"
-    />
-  </a>
+<a href="https://github.com/ARUNKUMARMANIMARAN">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ARUNKUMARMANIMARAN&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+</a>
+<a href="https://github.com/ARUNKUMARMANIMARAN">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARUNKUMARMANIMARAN&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Programming Languages"/>
+</a>
 
-  <a href="https://github.com/ARUNKUMARMANIMARAN">
-    <img
-      width="49%"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARUNKUMARMANIMARAN&layout=compact&theme=tokyonight&hide_border=true"
-      alt="Most Used Programming Languages"
-    />
-  </a>
+<br/><br/>
 
-  <br/><br/>
+<img width="70%" src="https://streak-stats.demolab.com?user=ARUNKUMARMANIMARAN&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
-  <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=ARUNKUMARMANIMARAN&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
+<br/><br/>
 
-  <br/><br/>
-
-  <a href="https://github.com/ARUNKUMARMANIMARAN">
-    <img
-      width="100%"
-      src="https://gitshine.com/trophy?username=ARUNKUMARMANIMARAN&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
-      alt="GitHub Profile Trophies"
-    />
-  </a>
+<a href="https://github.com/ARUNKUMARMANIMARAN">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=ARUNKUMARMANIMARAN&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Profile Trophies"/>
+</a>
 
 </div>
 
@@ -530,26 +457,15 @@ Whether it's discussing cybersecurity, collaborating on projects, exploring new 
 
 <div align="center">
 
-  <a href="https://arun-portfolio-ruddy-nine.vercel.app/">
-    <img
-      src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"
-      alt="Explore Portfolio"
-    />
-  </a>
-
-  <a href="https://www.linkedin.com/in/arun-kumar-manimaran-a8a65624a">
-    <img
-      src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="Connect on LinkedIn"
-    />
-  </a>
-
-  <a href="https://www.instagram.com/manimaranarunkumar/">
-    <img
-      src="https://img.shields.io/badge/FOLLOW%20ON%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-      alt="Follow on Instagram"
-    />
-  </a>
+<a href="https://arun-portfolio-ruddy-nine.vercel.app/">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/arun-kumar-manimaran-a8a65624a">
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+<a href="https://www.instagram.com/manimaranarunkumar/">
+  <img src="https://img.shields.io/badge/FOLLOW%20ON%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram"/>
+</a>
 
 </div>
 
@@ -557,16 +473,12 @@ Whether it's discussing cybersecurity, collaborating on projects, exploring new 
 
 <div align="center">
 
-  <h3>🔴 BUILD. 🔵 SECURE. 🟢 INNOVATE.</h3>
+### 🔴 BUILD. 🔵 SECURE. 🟢 INNOVATE.
 
-  **One vision. Three pillars. Endless possibilities.**
+**One vision. Three pillars. Endless possibilities.**
 
-  <br/>
+<br/>
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:2563EB,100:16A34A&height=120&section=footer"
-    width="100%"
-    alt="HYDRA Footer"
-  />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:2563EB,100:16A34A&height=120&section=footer" width="100%" alt="HYDRA Footer"/>
 
 </div>
