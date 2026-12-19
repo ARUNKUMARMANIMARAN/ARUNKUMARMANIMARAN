@@ -169,11 +169,11 @@ My current learning and development priorities include:
   />
 </a>
 
-<a href="https://github.com/ARUNKUMARMANIMARAN/TOURNEXUS">
+<a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION/tree/main/codenection">
   <img
     width="48%"
-    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=TOURNEXUS&theme=tokyonight&hide_border=true&description_lines_count=3&v=3"
-    alt="TOURNEXUS Repository"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=CODENECTION&theme=tokyonight&hide_border=true&description_lines_count=3&v=5"
+    alt="TOURNEXUS Project Repository"
   />
 </a>
 
@@ -189,24 +189,98 @@ My current learning and development priorities include:
 
 ---
 
-<!-- FEATURED PROJECT SPOTLIGHT -->
+<!-- TOURNEXUS PROJECT SPOTLIGHT -->
 
-### 🐉 PROJECT SPOTLIGHT: TOURNEXUS
+<div align="center">
 
-**Connecting Malaysia's Competitive Tech Community.**
+# 🐉 TOURNEXUS
 
-TOURNEXUS is a competitive technology platform designed to bring together technology enthusiasts across Malaysia who share an interest in competitive technology events.
+### DISCOVER. CONNECT. COLLABORATE. COMPETE.
 
-**Core areas:**
+**A Competitive Technology Platform**
+
+</div>
+
+TOURNEXUS is a platform designed to bring together technology enthusiasts through competitive technology events, team collaboration and performance tracking.
+
+It aims to provide a connected environment where participants can discover competitions, build teams, collaborate with members and track their competitive progress.
+
+### 🚀 PLATFORM FEATURES
+
+| Feature | Description |
+|:---|:---|
+| 🎯 Event Discovery | Explore technology competitions and discover opportunities. |
+| 🤝 Squad Search | Find teammates and connect with potential collaborators. |
+| 👥 Team Profiles | View team information and member profiles. |
+| ⚔️ War Room | Team communication and competition coordination space. |
+| 🏆 Global Ranking | View team and individual rankings, wins and XP. |
+| ✅ Task Management | Organise team activities and track tasks. |
+| 📊 Performance | Monitor competitive performance. |
+| 💰 Wealth & Budget | Dedicated areas for managing competition-related finances. |
+
+### 🖥️ PLATFORM INTERFACE
+
+**01 — WAR ROOM**
+
+A dedicated team collaboration space featuring team communication, member presence, challenge progress and team status.
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/codenection/tournexus-warroom.png"
+    width="100%"
+    alt="TOURNEXUS War Room Interface"
+  />
+</p>
+
+**02 — GLOBAL RANKING**
+
+A competitive leaderboard displaying team and hacker rankings, wins and experience points (XP).
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/codenection/tournexus-ranking.png"
+    width="100%"
+    alt="TOURNEXUS Global Ranking Interface"
+  />
+</p>
+
+**03 — EVENT DISCOVERY**
+
+An event discovery interface featuring competition categories, event listings, prize information and competition opportunities.
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/codenection/tournexus-events.png"
+    width="100%"
+    alt="TOURNEXUS Event Discovery Interface"
+  />
+</p>
+
+### 🎮 COMPETITIVE TECHNOLOGY AREAS
 
 - 🏆 Hackathons
 - 🔐 Capture The Flag (CTF)
 - 💡 Innovathons
 - 💻 Fast Coding Competitions
 
-The platform aims to help enthusiasts discover opportunities, connect with like-minded participants and build a stronger competitive technology community.
+### 🌟 PROJECT VISION
 
-**Discover. Connect. Collaborate. Compete.**
+TOURNEXUS aims to make competitive technology participation more accessible by bringing event discovery, team formation, collaboration and competitive progress into one platform.
+
+**Discover opportunities. Build your squad. Compete together.**
+
+<p align="center">
+  <a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION/tree/main/codenection">
+    <img
+      src="https://img.shields.io/badge/EXPLORE%20TOURNEXUS-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="Explore TOURNEXUS on GitHub"
+    />
+  </a>
+</p>
+
+---
+
+<!-- OTHER PROJECTS -->
 
 ### 🧪 OTHER PROJECT WORK
 
