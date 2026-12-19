@@ -226,10 +226,10 @@ A dedicated team collaboration space featuring team communication, member presen
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/codenection/tournexus-warroom.png"
-    width="100%"
-    alt="TOURNEXUS War Room Interface"
-  />
+  src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/tournexus-warroom.png"
+  width="100%"
+  alt="TOURNEXUS War Room"
+/>
 </p>
 
 **02 — GLOBAL RANKING**
@@ -238,10 +238,10 @@ A competitive leaderboard displaying team and hacker rankings, wins and experien
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/codenection/tournexus-ranking.png"
-    width="100%"
-    alt="TOURNEXUS Global Ranking Interface"
-  />
+  src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/tournexus-ranking.png"
+  width="100%"
+  alt="TOURNEXUS Global Ranking"
+/>
 </p>
 
 **03 — EVENT DISCOVERY**
@@ -250,10 +250,10 @@ An event discovery interface featuring competition categories, event listings, p
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/codenection/tournexus-events.png"
-    width="100%"
-    alt="TOURNEXUS Event Discovery Interface"
-  />
+  src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/tournexus-events.png"
+  width="100%"
+  alt="TOURNEXUS Event Discovery"
+/>
 </p>
 
 ### 🎮 COMPETITIVE TECHNOLOGY AREAS
