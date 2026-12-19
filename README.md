@@ -1,4 +1,3 @@
-
 <!--
   HYDRA // ARUN KUMAR A/L MANIMARAN
 
@@ -170,11 +169,11 @@ My current learning and development priorities include:
   />
 </a>
 
-<a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION">
+<a href="https://github.com/ARUNKUMARMANIMARAN/TOURNEXUS">
   <img
     width="48%"
-    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=CODENECTION&theme=tokyonight&hide_border=true&description_lines_count=3&v=2"
-    alt="CODENECTION Repository"
+    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=TOURNEXUS&theme=tokyonight&hide_border=true&description_lines_count=3&v=3"
+    alt="TOURNEXUS Repository"
   />
 </a>
 
@@ -188,11 +187,15 @@ My current learning and development priorities include:
 
 </div>
 
-### 🐉 PROJECT SPOTLIGHT: CODENECTION
+---
+
+<!-- FEATURED PROJECT SPOTLIGHT -->
+
+### 🐉 PROJECT SPOTLIGHT: TOURNEXUS
 
 **Connecting Malaysia's Competitive Tech Community.**
 
-CODENECTION is an application designed to bring together technology enthusiasts across Malaysia who share an interest in competitive technology events.
+TOURNEXUS is a competitive technology platform designed to bring together technology enthusiasts across Malaysia who share an interest in competitive technology events.
 
 **Core areas:**
 
@@ -210,7 +213,6 @@ The platform aims to help enthusiasts discover opportunities, connect with like-
 | Project | Focus |
 |:---|:---|
 | **SafeSpace** | Web-based safety and support platform |
-| **TOURNEXUS UTHM** | Tournament management platform |
 | **Cattle Rearing System** | Web-based management system |
 | **PEKAN GO** | Tourism application |
 
