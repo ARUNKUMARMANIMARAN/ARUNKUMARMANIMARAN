@@ -14,28 +14,18 @@
   <!-- HYDRA HEADER -->
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:DC2626,50:2563EB,100:16A34A&text=ARUN%20KUMAR%20A%2FL%20MANIMARAN&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=HYDRA%20%7C%20BUILD%20%E2%80%A2%20SECURE%20%E2%80%A2%20INNOVATE&descAlignY=58&descSize=15&animation=fadeIn"
+    src="./hydra-banner.png"
     width="100%"
     alt="HYDRA - Arun Kumar A/L Manimaran"
   />
 
   <br/>
 
-  
-<img
-  src="hydra-banner.png"
-  width="100%"
-  alt="HYDRA - Arun Kumar A/L Manimaran"
-/>
-
-
-<p align="center">
   <img
     src="./hydra-logo.png"
     width="150"
     alt="HYDRA Three-Headed Dragon Emblem"
   />
-</p>
 
   <br/><br/>
 
@@ -55,7 +45,11 @@
 
 ---
 
-## 👨‍💻 ABOUT ME
+<!-- ABOUT ME -->
+
+<p align="center">
+  <img src="./divider-about.png" width="100%" alt="About Me"/>
+</p>
 
 Hello! I'm **Arun Kumar A/L Manimaran**, a technology enthusiast from Malaysia with interests in cybersecurity, software development, server engineering and technological innovation.
 
@@ -97,7 +91,11 @@ My current learning and development priorities include:
 
 ---
 
-## 🐉 THE HYDRA FRAMEWORK
+<!-- HYDRA FRAMEWORK -->
+
+<p align="center">
+  <img src="./divider-framework.png" width="100%" alt="HYDRA Framework"/>
+</p>
 
 **Three heads. Three technical pillars. One mission.**
 
@@ -116,7 +114,11 @@ My current learning and development priorities include:
 
 ---
 
-## 🛠️ TECHNOLOGY STACK
+<!-- TECHNOLOGY STACK -->
+
+<p align="center">
+  <img src="./divider-stack.png" width="100%" alt="Technology Stack"/>
+</p>
 
 ### 🔴 CRIMSON | CYBERSECURITY & NETWORKING
 
@@ -142,7 +144,11 @@ My current learning and development priorities include:
 
 ---
 
-## 🚀 FEATURED REPOSITORIES
+<!-- FEATURED REPOSITORIES -->
+
+<p align="center">
+  <img src="./divider-repositories.png" width="100%" alt="Featured Repositories"/>
+</p>
 
 <div align="center">
 
@@ -204,7 +210,11 @@ The platform aims to help enthusiasts discover opportunities, connect with like-
 
 ---
 
-## 🐲 TECH NEXUS MALAYSIA
+<!-- TECH NEXUS MALAYSIA -->
+
+<p align="center">
+  <img src="./divider-community.png" width="100%" alt="Tech Nexus Malaysia"/>
+</p>
 
 <div align="center">
 
@@ -243,7 +253,11 @@ These experiences reflect my continued interest in technology competitions, prac
 
 ---
 
-## 📊 GITHUB STATISTICS
+<!-- GITHUB STATISTICS -->
+
+<p align="center">
+  <img src="./divider-stats.png" width="100%" alt="GitHub Statistics"/>
+</p>
 
 <div align="center">
 
@@ -286,6 +300,8 @@ These experiences reflect my continued interest in technology competitions, prac
       alt="GitHub Profile Trophies"
     />
   </a>
+
+</div>
 
 ---
 
