@@ -388,11 +388,7 @@ The system brings together cattle records, inventory management, food recommenda
 **01 — CATTLE FOOD CALCULATOR**
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/screenshots/cattle-food-calculator.png"
-    width="100%"
-    alt="Cattle Rearing System - Food Calculator"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/cattle-food-calculator.png" width="32%" />
 </p>
 
 **02 — PAYMENT SECURITY VERIFICATION**
@@ -400,21 +396,13 @@ The system brings together cattle records, inventory management, food recommenda
 The payment interface incorporates the Time-Locked Mouse Management (TLMM) approach as part of its verification process.
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/screenshots/payment-security-verification.png"
-    width="100%"
-    alt="Cattle Rearing System - Payment Security Verification"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/payment-security-verification.png" width="32%" />
 </p>
 
 **03 — CATTLE INVENTORY MANAGEMENT**
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/screenshots/cattle-inventory-management.png"
-    width="100%"
-    alt="Cattle Rearing System - Inventory Management"
-  />
+  <img src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/cattle-rearing-management-system/main/cattle-inventory-management.png" width="32%" />
 </p>
 
 ### 🌟 PROJECT OBJECTIVE
