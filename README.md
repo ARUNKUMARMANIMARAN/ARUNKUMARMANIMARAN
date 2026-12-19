@@ -169,19 +169,11 @@ My current learning and development priorities include:
   />
 </a>
 
-<a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION/tree/main/codenection">
-  <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=CODENECTION&theme=tokyonight&hide_border=true&description_lines_count=3&v=5"
-    alt="TOURNEXUS Project Repository"
-  />
-</a>
-
-<a href="https://github.com/ARUNKUMARMANIMARAN/UTM-HACKATHON">
+<a href="https://github.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/tree/main/Tournament_codex">
   <img
     width="48%"
     src="https://github-readme-stats.vercel.app/api/pin/?username=ARUNKUMARMANIMARAN&repo=UTM-HACKATHON&theme=tokyonight&hide_border=true"
-    alt="UTM Hackathon Repository"
+    alt="TOURNEXUS Project Repository"
   />
 </a>
 
@@ -201,7 +193,7 @@ My current learning and development priorities include:
 
 </div>
 
-TOURNEXUS is a platform designed to bring together technology enthusiasts through competitive technology events, team collaboration and performance tracking.
+TOURNEXUS is a competitive technology platform designed to bring together technology enthusiasts through competition discovery, team collaboration and performance tracking.
 
 It aims to provide a connected environment where participants can discover competitions, build teams, collaborate with members and track their competitive progress.
 
@@ -226,10 +218,10 @@ A dedicated team collaboration space featuring team communication, member presen
 
 <p align="center">
   <img
-  src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/tournexus-warroom.png"
-  width="100%"
-  alt="TOURNEXUS War Room"
-/>
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-warroom.png"
+    width="100%"
+    alt="TOURNEXUS War Room Interface"
+  />
 </p>
 
 **02 — GLOBAL RANKING**
@@ -238,10 +230,10 @@ A competitive leaderboard displaying team and hacker rankings, wins and experien
 
 <p align="center">
   <img
-  src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/tournexus-ranking.png"
-  width="100%"
-  alt="TOURNEXUS Global Ranking"
-/>
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-ranking.png"
+    width="100%"
+    alt="TOURNEXUS Global Ranking Interface"
+  />
 </p>
 
 **03 — EVENT DISCOVERY**
@@ -250,10 +242,10 @@ An event discovery interface featuring competition categories, event listings, p
 
 <p align="center">
   <img
-  src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/CODENECTION/main/tournexus-events.png"
-  width="100%"
-  alt="TOURNEXUS Event Discovery"
-/>
+    src="https://raw.githubusercontent.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/main/Tournament_codex/tournexus-events.png"
+    width="100%"
+    alt="TOURNEXUS Event Discovery Interface"
+  />
 </p>
 
 ### 🎮 COMPETITIVE TECHNOLOGY AREAS
@@ -270,7 +262,7 @@ TOURNEXUS aims to make competitive technology participation more accessible by b
 **Discover opportunities. Build your squad. Compete together.**
 
 <p align="center">
-  <a href="https://github.com/ARUNKUMARMANIMARAN/CODENECTION/tree/main/codenection">
+  <a href="https://github.com/ARUNKUMARMANIMARAN/UTM-HACKATHON/tree/main/Tournament_codex">
     <img
       src="https://img.shields.io/badge/EXPLORE%20TOURNEXUS-181717?style=for-the-badge&logo=github&logoColor=white"
       alt="Explore TOURNEXUS on GitHub"
@@ -286,11 +278,11 @@ TOURNEXUS aims to make competitive technology participation more accessible by b
 
 | Project | Focus |
 |:---|:---|
-| **SafeSpace** | Web-based safety and support platform |
-| **Cattle Rearing System** | Web-based management system |
+| **CODENECTION / SafeSpace** | One project — web-based application and platform |
+| **Cattle Rearing System** | Full-stack web application |
 | **PEKAN GO** | Tourism application |
 
-<sub>Some projects are academic, developmental or collaborative work and may not be publicly available.</sub>
+<sub>CODENECTION and SafeSpace refer to the same project and are listed together to avoid duplication. Some projects are academic, developmental or collaborative work and may not be publicly available.</sub>
 
 ---
 
